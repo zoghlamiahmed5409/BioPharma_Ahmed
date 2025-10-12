@@ -1,5 +1,5 @@
 # config.py
-KAFKA_BROKER = "kafka:9092"   # ou "localhost:9092" si tu testes local sans compose
+KAFKA_BROKER = "localhost:9092"   # ou "localhost:9092" si tu testes local sans compose
 KAFKA_TOPIC = "biopharma-production"
 
 ELASTICSEARCH_HOST = "http://elasticsearch:9200"  # ou http://localhost:9200
